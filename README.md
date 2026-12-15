@@ -1,17 +1,39 @@
-# Last Export
+<h1 align="center">Last Export</h1>
 
-Ночная типография, дождь за окнами и лифт, который едет не совсем туда.
+<p align="center">A first-person browser game set in a night print shop by the railway.</p>
 
-**[Играть в браузере](https://iddictive.github.io/last-export-demo/)**
+<p align="center">
+  <a href="https://iddictive.github.io/last-export-demo/"><strong>Play in your browser</strong></a> ·
+  <a href="#controls">Controls</a> ·
+  <a href="#100-stars">100-star goal</a> ·
+  <a href="#credits">Credits</a>
+</p>
 
-На компьютере: WASD — ходить, мышь — смотреть, E — взаимодействовать, Esc — пауза. На сенсорном экране управление появляется в игре. Попробуйте найти ключ.
+<p align="center">
+  <a href="https://iddictive.github.io/last-export-demo/"><img src="media/workshop.jpg" alt="Gameplay screenshot of the night print shop, with light falling through the factory windows" width="960"></a>
+</p>
 
-За 24 часа я собрал эту браузерную игру с GPT‑6.3 Astra через GPT Dot. Afterlight был референсом по атмосфере и графике; его код и материалы не использованы. Это не «игра за один промпт»: за день было больше 300 моих сообщений с идеями, вопросами и поправками.
+Walk the shop, inspect the prints, and take a look out at the tracks. If you find a key, keep it.
 
-## 100 звёзд на GitHub
+## Controls
 
-На 100 звёздах открою исходники и выложу историю разработки: промпты, правки, неудачные итерации и что из них в итоге заработало. Личные данные и приватные ссылки в историю не войдут.
+| Input | Action |
+| --- | --- |
+| WASD + mouse | Move and look |
+| E | Interact |
+| F | Toggle the flashlight |
+| Esc | Pause and open settings |
 
-Сейчас здесь только собранная браузерная демка, не исходный проект.
+On touchscreens, use the on-screen controls. The interface supports English, Russian and Spanish.
 
-Автор: [Михаил Дроздов](https://iddictive.us/) · [Formatry](https://formatry.cc/)
+## 100 stars
+
+At **100 GitHub stars**, I'll release the source project and an edited development log: prompts, corrections, failed takes and what finally worked.
+
+This repository contains the **compiled GitHub Pages demo**, not the source project. The JavaScript and assets the browser needs are public; the original project files and development history are not included.
+
+## Credits
+
+Made by [Mikhail Drozdov](https://iddictive.us/) with **GPT‑6.3 Astra in GPT Dot**. The first playable version came together over 24 hours and more than 300 messages. [Afterlight](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) was the visual reference; its code and assets are not included.
+
+[Formatry](https://formatry.cc/) · [Dependency licenses](docs/licenses)
