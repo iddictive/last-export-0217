@@ -1,17 +1,16 @@
 <h1 align="center">Last Export</h1>
 
-<p align="center">A first-person browser game set in a night print shop by the railway.</p>
+<p align="center"><strong>What can GPT Dot running Astra 6.3 build in 24 hours?</strong></p>
 
-<p align="center">
-  <a href="https://iddictive.github.io/last-export-demo/"><strong>Play in your browser</strong></a> ·
-  <a href="#controls">Controls</a> ·
-  <a href="#100-stars">100-star goal</a> ·
-  <a href="#credits">Credits</a>
-</p>
+<p align="center"><a href="https://iddictive.github.io/last-export-demo/"><strong>Play Last Export ↗</strong></a></p>
 
 <p align="center">
   <a href="https://iddictive.github.io/last-export-demo/"><img src="media/workshop.jpg" alt="Gameplay screenshot of the night print shop, with light falling through the factory windows" width="960"></a>
 </p>
+
+## The 24-hour experiment
+
+I gave myself 24 hours to see what I could make with GPT Dot running Astra 6.3. I used [Afterlight](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) as the visual reference and kept playtesting and directing changes as we went. The result is Last Export: a first-person browser game set in a night print shop by the railway.
 
 Walk the shop, inspect the prints, and take a look out at the tracks. If you find a key, keep it.
 
@@ -34,6 +33,6 @@ This repository contains the **compiled GitHub Pages demo**, not the source proj
 
 ## Credits
 
-Made by [Mikhail Drozdov](https://iddictive.us/) with **GPT‑6.3 Astra in GPT Dot**. The first playable version came together over 24 hours and more than 300 messages. [Afterlight](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) was the visual reference; its code and assets are not included.
+Made by [Mikhail Drozdov](https://iddictive.us/) with GPT Dot. Afterlight was a visual reference only; its code and assets are not included.
 
 [Formatry](https://formatry.cc/) · [Dependency licenses](docs/licenses)
