@@ -1,18 +1,12 @@
-<h1 align="center">Last Export</h1>
+<a href="https://iddictive.github.io/last-export-demo/"><img src="media/last-export-cover.jpg" alt="Last Export. A 24-hour game experiment set in a night print shop." width="1200"></a>
 
-<p align="center"><strong>What can GPT Dot running Astra 6.3 build in 24 hours?</strong></p>
+## [Play Last Export ↗](https://iddictive.github.io/last-export-demo/)
 
-<p align="center"><a href="https://iddictive.github.io/last-export-demo/"><strong>Play Last Export ↗</strong></a></p>
-
-<p align="center">
-  <a href="https://iddictive.github.io/last-export-demo/"><img src="media/workshop.jpg" alt="Gameplay screenshot of the night print shop, with light falling through the factory windows" width="960"></a>
-</p>
+A first-person browser game. The shop is still open. It's raining outside. Don't forget to find the key.
 
 ## The 24-hour experiment
 
 I gave myself 24 hours to see what I could make with GPT Dot running Astra 6.3. I used [Afterlight](https://afterlight-piscine-des-ormes.openai.chatgpt.site/) as the visual reference and kept playtesting and directing changes as we went. The result is Last Export: a first-person browser game set in a night print shop by the railway.
-
-Walk the shop, inspect the prints, and take a look out at the tracks. If you find a key, keep it.
 
 ## Controls
 
