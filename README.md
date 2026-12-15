@@ -1,4 +1,4 @@
-<a href="https://iddictive.github.io/last-export-demo/"><img src="media/last-export-cover.jpg" alt="Last Export. A 24-hour game experiment set in a night print shop." width="1200"></a>
+<a href="https://iddictive.github.io/last-export-demo/"><img src="media/last-export-contact-sheet.png" alt="Four gameplay stills from Last Export." width="1200"></a>
 
 ## [Play Last Export ↗](https://iddictive.github.io/last-export-demo/)
 
