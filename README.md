@@ -1,6 +1,6 @@
-<a href="https://iddictive.github.io/last-export-demo/"><img src="media/last-export-contact-sheet.png" alt="Four gameplay stills from Last Export." width="1200"></a>
+<a href="https://iddictive.github.io/last-export-0217/"><img src="media/last-export-contact-sheet.png" alt="Four gameplay stills from Last Export." width="1200"></a>
 
-## [Play Last Export ↗](https://iddictive.github.io/last-export-demo/)
+## [Play Last Export ↗](https://iddictive.github.io/last-export-0217/)
 
 A first-person browser game. The shop is still open. It's raining outside. Don't forget to find the key.
 
