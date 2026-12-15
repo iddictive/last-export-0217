@@ -13,9 +13,13 @@ I gave myself 24 hours to see what I could make with GPT Dot running Astra 6.3. 
 | Input | Action |
 | --- | --- |
 | WASD + mouse | Move and look |
-| E | Interact |
-| F | Toggle the flashlight |
+| E | Interact or pick up equipment |
+| F | Turn the flashlight on or off |
+| V | Cycle between white, red and UV light |
+| T | Put on or remove the thermal goggles |
 | Esc | Pause and open settings |
+
+Pick up the flashlight from the worktable. Look for UV marks to find the goggles.
 
 On touchscreens, use the on-screen controls. The interface supports English, Russian and Spanish.
 

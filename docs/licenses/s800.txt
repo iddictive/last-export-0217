@@ -1,0 +1,4 @@
+Honda s800 — Alexios Apokaukos
+https://sketchfab.com/3d-models/honda-s800-fa6c6113f1e34d9baaff80b5b586a25d
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Rebuilt with src/yard/bake-roadster.mjs: panel dents, baked sky visibility and hidden picking mesh. Runtime scale, aged finishes, optics and bay lighting.
