@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#111414">
+    <title>Last Export — Formatry Girl</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23111414'/%3E%3Cg fill='none' stroke='%23ffb98e' stroke-width='2'%3E%3Cpath d='M16 2v28M2 16h28'/%3E%3Ccircle cx='16' cy='16' r='9'/%3E%3C/g%3E%3C/svg%3E">
+    <script type="module" crossorigin src="./assets/index-BGVhO5Tz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-g37tTynJ.css">
+  </head>
+  <body data-mode="loading">
+    <svg class="glyphs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M12 1v22M1 12h22"/></symbol>
+      <symbol id="go" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+      <symbol id="soundOff" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5"/></symbol>
+      <symbol id="soundOn" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8.5q3 3.5 0 7m3-10q6 6.5 0 13"/></symbol>
+      <symbol id="stop" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.1"/></symbol>
+      <symbol id="light" viewBox="0 0 24 24"><path d="M7 6h10v3l-2.5 3v8h-5v-8L7 9zM8 2l1 1m7-1-1 1m-3-2v2M7 9h10"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5.5 5.5l13 13m0-13-13 13"/></symbol>
+      <symbol id="still" viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+      <symbol id="reverse" viewBox="0 0 24 24"><path d="M6 5h11a5 5 0 0 1 5 5M9 2 6 5l3 3M18 19H7a5 5 0 0 1-5-5m13 2 3 3-3 3"/></symbol>
+    </svg>
+    <canvas id="world" aria-label="Печатный цех, вид от первого лица" aria-describedby="guide" tabindex="-1"></canvas>
+    <main id="cover">
+      <img class="backplate" fetchpriority="high" src="./assets/art/annex-0217.webp"
+        sizes="(min-aspect-ratio: 8/5) 100vw, 160vh"
+        srcset="assets/art/annex-0217.webp 1440w, assets/art/annex-0217-2x.webp 2880w"
+        width="1440" height="900" alt="">
+      <div class="titles">
+        <p class="imprint"><svg aria-hidden="true"><use href="#mark"/></svg>Formatry Girl <span>02:17</span></p>
+        <h1 lang="en" translate="no">Last Export</h1>
+        <div class="actions" id="entrance" hidden>
+          <button class="primary" id="enter">Войти в цех<svg aria-hidden="true"><use href="#go"/></svg></button>
+          <button class="icon audio" id="entranceSound" aria-label="Звук" aria-pressed="false" hidden><svg aria-hidden="true"><use href="#soundOff"/></svg></button>
+        </div>
+        <div id="loading" role="status"><span>Открываем цех…</span><i></i></div>
+        <div id="failure" hidden>
+          <p id="issue" role="alert">Не удалось открыть цех.</p>
+          <button class="primary" id="retry">Попробовать снова</button>
+        </div>
+      </div>
+      <p id="guide"><span class="keyboard">WASD — ходьба · Мышь — взгляд · Esc — пауза</span><span class="touch">Слева — движение · Справа — обзор</span></p>
+    </main>
+
+    <div id="hud" hidden>
+      <div class="tools">
+        <button class="icon torch touch" id="torch" aria-label="Фонарь" aria-pressed="false" hidden><svg aria-hidden="true"><use href="#light"/></svg></button>
+        <button class="icon" id="pause" aria-label="Пауза" title="Пауза (Esc)"><svg aria-hidden="true"><use href="#stop"/></svg></button>
+      </div>
+      <span id="aim" aria-hidden="true"></span>
+      <div id="stick" class="touch" aria-hidden="true"></div>
+      <button id="focus" class="spot" hidden><kbd class="keyboard">E</kbd><span></span></button>
+    </div>
+
+    <dialog id="settings" aria-labelledby="settingsHeading settingsState">
+      <header class="session">
+        <p id="settingsState" class="pause-state">Пауза</p>
+        <h2 id="settingsHeading" lang="en" translate="no">Last Export</h2>
+        <button class="primary" id="resume" autofocus>Продолжить<svg aria-hidden="true"><use href="#go"/></svg></button>
+        <button id="cancelPrint" hidden>Отменить печать</button>
+      </header>
+      <div class="options">
+        <section class="settings" aria-labelledby="graphicsHeading">
+          <h3 id="graphicsHeading">Графика</h3>
+          <button id="quality" class="setting">Качество<span></span></button>
+          <button id="reflections" class="setting" aria-pressed="false" hidden>Отражения в воде<span></span></button>
+          <button id="beams" class="setting" aria-pressed="false" hidden>Объёмные лучи<span></span></button>
+        </section>
+        <section class="settings" aria-labelledby="cameraHeading">
+          <h3 id="cameraHeading">Камера</h3>
+          <button id="autoExposure" class="setting" aria-pressed="false" hidden>Автоэкспозиция<span></span></button>
+          <label id="ev" class="setting range" hidden>Поправка экспозиции<input id="exposure" type="range" min="-1" max="1" step="0.1" value="0"><output id="reading" for="exposure">0 EV</output></label>
+          <button id="flashlight" class="setting" aria-pressed="false" hidden>Фонарь<span></span></button>
+          <button id="steady" class="setting" aria-pressed="false">Спокойный режим<span></span></button>
+          <button id="optics" class="setting" aria-pressed="false" hidden>Оптика объектива<span></span></button>
+        </section>
+        <section id="audioOptions" class="settings" aria-labelledby="audioHeading" hidden>
+          <h3 id="audioHeading">Звук</h3>
+          <button id="sound" class="setting" aria-pressed="false">Воспроизведение<span></span></button>
+          <label id="gain" class="setting range" hidden>Громкость<input id="volume" type="range" min="0" max="100" step="1" value="100"><output id="level" for="volume">100 %</output></label>
+        </section>
+      </div>
+      <div class="utilities">
+        <button id="photo"><svg aria-hidden="true"><use href="#still"/></svg>Сохранить кадр</button>
+        <button id="full" hidden><svg aria-hidden="true"><use href="#expand"/></svg><span>Во весь экран</span></button>
+        <button id="reset"><svg aria-hidden="true"><use href="#reverse"/></svg>Вернуться ко входу</button>
+        <p class="hint keyboard">WASD — ходьба · Shift — бег<br>C — присесть · Z — приблизить<br>Мышь или стрелки — взгляд<br>E — действие · F — фонарь<br>M — звук · P — кадр · Esc — пауза</p>
+        <p class="hint touch">Смотрите движением пальца, приближайте двумя. Коснитесь предмета вблизи.</p>
+      </div>
+    </dialog>
+
+    <dialog id="proof" aria-labelledby="artName">
+      <div id="paper" hidden>
+        <img id="original" alt="">
+        <img id="reversePrint" alt="" hidden>
+      </div>
+      <div class="caption">
+        <div class="heading">
+          <h2 id="artName"></h2>
+          <button id="dismiss" class="icon" aria-label="Закрыть" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+        </div>
+        <div class="legend" aria-live="polite">
+          <p id="artText"></p>
+          <p id="reverseText" hidden></p>
+        </div>
+      </div>
+      <button id="turn" hidden><svg aria-hidden="true"><use href="#reverse"/></svg>Перевернуть</button>
+    </dialog>
+    <p id="notice" role="status" hidden></p>
+    <noscript>Чтобы войти в цех, включите JavaScript.</noscript>
+  </body>
+</html>
