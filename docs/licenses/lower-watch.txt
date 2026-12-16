@@ -1,0 +1,9 @@
+Steampunk - Styled Combat Diving Suit — HighPolyDensity
+https://sketchfab.com/3d-models/steampunk-styled-combat-diving-suit-7f246e66cf9549cda7e5a870377023f9
+Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Changes for Last Export: Original FBX converted to glTF, fitted to the game scale, textures resampled and packed. Original skin and finger weights retained.
+
+Animated Astronaut Character in Space Suit Loop — LasquetiSpice
+https://sketchfab.com/3d-models/animated-astronaut-character-in-space-suit-loop-8fe5c8d3365e4d87bb7bc253d53a64e1
+Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Changes for Last Export: Textures resampled and converted to glTF metallic-roughness, geometry compressed losslessly, animation clips omitted because the game drives the original bones. Original skin and finger weights retained.
