@@ -1,4 +1,4 @@
-import{B as e,C as t,D as n,E as r,F as i,G as a,H as o,I as s,J as c,K as l,L as u,M as d,N as f,P as p,R as m,S as h,T as g,U as _,V as v,W as y,_ as ee,a as te,b,c as x,d as ne,f as re,g as S,h as C,i as ie,j as w,l as T,m as ae,n as E,o as oe,p as D,q as O,r as se,s as ce,u as k,v as A,w as le,x as j,y as ue,z as M}from"./main-B2S9ze6U.js";var N=class extends w{updateProjectionMatrix(){}},P=`uniform sampler2D tInput;uniform vec2 resolution;uniform float bSigma;varying vec2 vUv;
+import{B as e,C as t,D as n,E as r,F as i,G as a,H as o,I as s,J as c,K as l,L as u,M as d,N as f,P as p,R as m,S as h,T as g,U as _,V as v,W as y,_ as ee,a as te,b,c as x,d as ne,f as re,g as S,h as C,i as ie,j as w,l as T,m as ae,n as E,o as oe,p as D,q as O,r as se,s as ce,u as k,v as A,w as le,x as j,y as ue,z as M}from"./main-C93IoWzY.js";var N=class extends w{updateProjectionMatrix(){}},P=`uniform sampler2D tInput;uniform vec2 resolution;uniform float bSigma;varying vec2 vUv;
 #if (KSIZE_ENUM == 0)
 #define KSIZE 2
 #define MSIZE 5
