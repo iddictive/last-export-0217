@@ -1,0 +1,17 @@
+Last Export · Feature benchmark music
+
+Algate — James Gargette (posted as cinameng)
+Source and license: https://opengameart.org/content/algate
+Official source WAV and MP3 archive: https://opengameart.org/sites/default/files/algate.zip
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+Last Export edit: two eight-bar passes at 127 BPM, using the four original
+phase-aligned WAV mixes (low, full, no kick, bass). The mix changes at bars
+0, 2, 6, 8, 10, 14 of sixteen, with 120 ms crossfades before each change.
+The reduced variations at bars 6 and 8 retain the low groove underneath
+(52% low / 48% no kick and 73% low / 27% bass, respectively).
+34 Hz high-pass, +4 dB gain and a short seam fade, encoded as stereo 32 kHz
+MP3 at 112 kbps. No change to authorship; the author did not endorse this demo.
+
+Source archive SHA-256: 394868e3d533f6e447165391ab2876913b712559390bf73f4f839b798ebd8ced
+Delivered MP3 SHA-256: b40d735244d8093fb034b84de8b6a756ce160ba63c08fae10889e932e8fdc0e3
