@@ -1,0 +1,27 @@
+Lake Baikal photographic material for the eBASH ident
+
+"Трещина на льду Байкала.jpg" (Top view of a crack on the ice of Lake Baikal)
+Author: Ted.ns, 23 March 2023
+Source: https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B5%D1%89%D0%B8%D0%BD%D0%B0_%D0%BD%D0%B0_%D0%BB%D1%8C%D0%B4%D1%83_%D0%91%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB%D0%B0.jpg
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Source SHA-1: 5c8558019f63b611c950175c6248d33a16447540 (verified)
+Source image dimensions: 3200 × 2132.
+Adaptation: local resize to 2400px, WebP encoding; runtime color grading,
+mirrored UV tiling and luminance-derived roughness/normal maps for 3D ice.
+No endorsement by the original author is implied.
+
+Snow material: Snow 02, Rob Tuytel, Poly Haven. Source https://polyhaven.com/a/snow_02 ; CC0, https://creativecommons.org/publicdomain/zero/1.0/ ; 2K diffuse, GL normal and displacement maps used as local material and geometry inputs.
+
+Sky HDRI: Overcast Soil (Pure Sky), original photography Sergej Majboroda,
+sky-only edit Jarod Guest, Poly Haven. Source: https://polyhaven.com/a/overcast_soil_puresky
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+Original 4K Radiance HDR downloaded directly from:
+https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/overcast_soil_puresky_4k.hdr
+Original SHA-256: 717958e9dfd092fcead82ff4691f3d615088803dd1888bb638ba948669021140.
+Local adaptations: linear-radiance dusk exposure (luminance curve and cool RGB gain).
+Visible sky storm-overcast-sky-4k.webp: 4096 × 2048 lossless sRGB, SHA-256
+9a426252d5c5c84a4663275044bab9902f95411be1817cdee21bdb30faaf5fb4.
+PBR IBL storm-overcast-ibl-1k.hdr: 1024 × 512 area-averaged linear Radiance RGBE, SHA-256
+db9f7e3b577f55ea411ec947a30f1bce1533b51c63a499edfb4cca4496fc5a5c.
+Both derivatives remain registered to the same source spherical radiance.
