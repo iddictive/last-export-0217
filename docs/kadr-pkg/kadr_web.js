@@ -1350,6 +1350,10 @@ function __wbg_get_imports() {
             const ret = arg0.maxTextureDimension3D;
             return ret;
         },
+        __wbg_maxTouchPoints_2d80c8c779791c06: function(arg0) {
+            const ret = arg0.maxTouchPoints;
+            return ret;
+        },
         __wbg_maxUniformBufferBindingSize_37848d298b8c6776: function(arg0) {
             const ret = arg0.maxUniformBufferBindingSize;
             return ret;
