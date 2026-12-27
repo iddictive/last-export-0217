@@ -84,7 +84,8 @@ All keyboard bindings can be remapped in **`Esc → Settings → Controls`**. On
 | On foot | `E` | Interact, pick up gear, board car, operate lift |
 | On foot | `F` / `V` | Toggle flashlight / cycle white, red, and UV modes |
 | On foot | `T` | Toggle thermal goggles |
-| On foot | `1` / `LMB` / `R` | Equip pistol / fire / reload (once picked up) |
+| On foot | `Q` / `LMB` / `RMB` / `R` | Equip pistol / fire / aim / reload (`?loadout=all` unlocks full kit) |
+| On foot | `I` + `E` | Draw and inhale Rapida (10 s Slo-Mo & spectral optics) |
 | On foot | `Esc` | Pause menu, graphics settings, rebindable controls, and benchmark |
 | Driving (Honda S800) | `WASD` / `Space` / `Shift` | Drive / handbrake / clutch |
 | Driving (Honda S800) | `T` | Open 3D tuning tablet in hands |
