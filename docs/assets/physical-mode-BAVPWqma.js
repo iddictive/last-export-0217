@@ -1,0 +1,1 @@
+function e(e=globalThis.location?.search??``){if(!e)return!0;let t=new URLSearchParams(e),n=t.get(`physical`);return n!==`0`&&n!==`false`&&t.get(`lighting`)!==`legacy`}export{e as t};

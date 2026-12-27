@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#111414">
+    <style>html:not([data-boot-locale]) #loading>.loading-phase,html:not([data-boot-locale]) #guide{visibility:hidden}</style>
+    <title>Last Export — Formatry Girl</title>
+    <link rel="canonical" href="https://iddictive.github.io/last-export-0217/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Last Export — Formatry Girl">
+    <meta property="og:description" content="A playable browser demo set in a night print shop. Warm lamps, wet rails, and one last job on the press.">
+    <meta property="og:url" content="https://iddictive.github.io/last-export-0217/">
+    <meta property="og:image" content="https://iddictive.github.io/last-export-0217/assets/social/workshop-63edf550b552e9c0.jpg">
+    <meta property="og:image:secure_url" content="https://iddictive.github.io/last-export-0217/assets/social/workshop-63edf550b552e9c0.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    <meta property="og:image:alt" content="A warmly lit proof table and printing press seen from the gallery of the night workshop.">
+    <meta name="description" content="A playable browser demo set in a night print shop. Warm lamps, wet rails, and one last job on the press.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Last Export — Formatry Girl">
+    <meta name="twitter:description" content="A playable browser demo set in a night print shop. Warm lamps, wet rails, and one last job on the press.">
+    <meta name="twitter:image" content="https://iddictive.github.io/last-export-0217/assets/social/workshop-63edf550b552e9c0.jpg">
+    <meta name="twitter:image:alt" content="A warmly lit proof table and printing press seen from the gallery of the night workshop.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23111414'/%3E%3Cg fill='none' stroke='%23ffb98e' stroke-width='2'%3E%3Cpath d='M16 2v28M2 16h28'/%3E%3Ccircle cx='16' cy='16' r='9'/%3E%3C/g%3E%3C/svg%3E">
+    <script type="module" crossorigin src="./assets/index-C5T2tk79.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-4lX-uqy1.css">
+  </head>
+  <body data-mode="loading">
+    <svg class="glyphs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M12 1v22M1 12h22"/></symbol>
+      <symbol id="go" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+      <symbol id="soundOff" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5"/></symbol>
+      <symbol id="soundOn" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8.5q3 3.5 0 7m3-10q6 6.5 0 13"/></symbol>
+      <symbol id="stop" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.1"/></symbol>
+      <symbol id="light" viewBox="0 0 24 24"><path d="M7 6h10v3l-2.5 3v8h-5v-8L7 9zM8 2l1 1m7-1-1 1m-3-2v2M7 9h10"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5.5 5.5l13 13m0-13-13 13"/></symbol>
+      <symbol id="still" viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+      <symbol id="reverse" viewBox="0 0 24 24"><path d="M6 5h11a5 5 0 0 1 5 5M9 2 6 5l3 3M18 19H7a5 5 0 0 1-5-5m13 2 3 3-3 3"/></symbol>
+    </svg>
+    <canvas id="world" aria-label="Print workshop, first-person view" aria-describedby="guide" tabindex="-1"></canvas>
+    <main id="cover">
+      <picture class="backplate">
+        <source media="(hover: none), (pointer: coarse)" srcset="assets/art/annex-0217.webp">
+        <img class="backplate" fetchpriority="high" src="./assets/art/annex-0217.webp"
+        sizes="(min-aspect-ratio: 8/5) 100vw, 160vh"
+        srcset="assets/art/annex-0217.webp 1440w, assets/art/annex-0217-2x.webp 2880w"
+        width="1440" height="900" alt=""></picture>
+      <div class="titles">
+        <p class="imprint"><svg aria-hidden="true"><use href="#mark"/></svg>Formatry Girl <span>02:17</span></p>
+        <h1 lang="en" translate="no">Last Export</h1>
+        <div class="actions" id="entrance" hidden>
+          <button class="primary" id="enter">Войти в цех<svg aria-hidden="true"><use href="#go"/></svg></button>
+          <button class="icon audio" id="entranceSound" aria-label="Звук" aria-pressed="false" hidden><svg aria-hidden="true"><use href="#soundOff"/></svg></button>
+        </div>
+        <div id="loading" role="status" aria-atomic="false">
+          <b>1/6</b>
+          <div class="loading-phase"><span data-boot-ru="Открываем цех" data-boot-es="Abriendo el taller">Opening the workshop</span><span class="loading-dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></div>
+          <small aria-live="off"></small>
+        </div>
+        <div id="failure" hidden>
+          <p id="issue" role="alert" data-boot-ru="Не удалось открыть цех." data-boot-es="No se pudo abrir el taller.">Could not open the workshop.</p>
+          <div class="actions">
+            <button class="primary" id="retry" data-boot-ru="Попробовать снова" data-boot-es="Reintentar">Retry</button>
+            <button type="button" id="copyIssue" data-boot-ru="Копировать ошибку" data-boot-es="Copiar error">Copy error</button>
+          </div>
+        </div>
+      </div>
+      <p id="guide"><span class="keyboard" data-boot-ru="WASD — ходьба / Мышь — взгляд / Esc — пауза" data-boot-es="WASD — Moverse / Ratón — Mirar / Esc — Pausa">WASD — Move / Mouse — Look / Esc — Pause</span><span class="touch" data-boot-ru="Слева — движение / Справа — обзор" data-boot-es="Izquierda — Moverse / Derecha — Mirar">Left — Move / Right — Look</span></p>
+      <script>
+        // Translate the visible shell before the deferred game module can run.
+        (() => {
+          const supported = new Set(['en','ru','es']);
+          let saved;
+          try { saved = localStorage.getItem('last-export:language'); } catch {}
+          const browser = [...(navigator.languages ?? []),navigator.language]
+            .filter(locale => typeof locale === 'string')
+            .map(locale => locale.trim().split(/[-_]/)[0].toLowerCase())
+            .find(locale => supported.has(locale));
+          const lang = supported.has(saved) ? saved : browser ?? 'en';
+          const root = document.documentElement;
+          root.lang = lang;
+          for (const node of document.querySelectorAll('#cover [data-boot-ru]')) {
+            if (lang !== 'en') node.textContent = node.getAttribute('data-boot-'+lang);
+          }
+          const canvas = document.getElementById('world');
+          if (canvas && lang !== 'en') canvas.setAttribute('aria-label',{
+            ru:'Печатный цех, вид от первого лица',es:'Taller de impresión, vista en primera persona'
+          }[lang]);
+          root.setAttribute('data-boot-locale',lang);
+        })();
+      </script>
+    </main>
+
+    <div id="hud" hidden>
+      <div class="tools">
+        <button class="icon torch touch" id="torch" aria-label="Фонарь" aria-pressed="false" hidden><svg aria-hidden="true"><use href="#light"/></svg></button>
+        <button class="icon" id="pause" aria-label="Пауза" title="Пауза (Esc)"><svg aria-hidden="true"><use href="#stop"/></svg></button>
+      </div>
+      <span id="aim" aria-hidden="true"></span>
+      <div id="stick" class="touch" aria-hidden="true"></div>
+      <button id="focus" class="spot" hidden><kbd class="keyboard">E</kbd><span></span></button>
+    </div>
+
+    <dialog id="settings" aria-labelledby="settingsHeading settingsState">
+      <header class="session">
+        <p id="settingsState" class="pause-state">Пауза</p>
+        <h2 id="settingsHeading" lang="en" translate="no">Last Export</h2>
+        <button class="primary" id="resume" autofocus>Продолжить<svg aria-hidden="true"><use href="#go"/></svg></button>
+        <button id="cancelPrint" hidden>Отменить печать</button>
+      </header>
+      <div class="options">
+        <section class="settings" aria-labelledby="graphicsHeading">
+          <h3 id="graphicsHeading">Графика</h3>
+          <button id="quality" class="setting">Качество<span></span></button>
+          <button id="reflections" class="setting" aria-pressed="false" hidden>Отражения в воде<span></span></button>
+          <button id="beams" class="setting" aria-pressed="false" hidden>Объёмные лучи<span></span></button>
+        </section>
+        <section class="settings" aria-labelledby="cameraHeading">
+          <h3 id="cameraHeading">Камера</h3>
+          <button id="autoExposure" class="setting" aria-pressed="false" hidden>Автоэкспозиция<span></span></button>
+          <label id="ev" class="setting range" hidden>Поправка экспозиции<input id="exposure" type="range" min="-1" max="1" step="0.1" value="0"><output id="reading" for="exposure">0 EV</output></label>
+          <button id="flashlight" class="setting" aria-pressed="false" hidden>Фонарь<span></span></button>
+          <button id="lampMode" class="setting" hidden>Режим фонаря<span>Белый</span></button>
+          <button id="thermal" class="setting" aria-pressed="false" hidden>Тепловизор<span></span></button>
+          <button id="steady" class="setting" aria-pressed="false">Спокойный режим<span></span></button>
+          <button id="optics" class="setting" aria-pressed="false" hidden>Оптика объектива<span></span></button>
+        </section>
+        <section id="audioOptions" class="settings" aria-labelledby="audioHeading" hidden>
+          <h3 id="audioHeading">Звук</h3>
+          <button id="sound" class="setting" aria-pressed="false">Воспроизведение<span></span></button>
+          <label id="gain" class="setting range" hidden>Громкость<input id="volume" type="range" min="0" max="100" step="1" value="100"><output id="level" for="volume">100 %</output></label>
+        </section>
+      </div>
+      <div class="utilities">
+        <button id="photo"><svg aria-hidden="true"><use href="#still"/></svg>Сохранить кадр</button>
+        <button id="full" hidden><svg aria-hidden="true"><use href="#expand"/></svg><span>Во весь экран</span></button>
+        <button id="reset"><svg aria-hidden="true"><use href="#reverse"/></svg>Вернуться ко входу</button>
+        <p class="hint keyboard">WASD — ходьба, Shift — бег<br>C — присесть, Z — приблизить<br>Мышь или стрелки — взгляд<br>E — действие, F — фонарь, V — режим<br>M — звук, P — кадр, Esc — пауза</p>
+        <p class="hint touch">Смотрите движением пальца, приближайте двумя. Коснитесь предмета вблизи.</p>
+      </div>
+    </dialog>
+
+    <dialog id="proof" aria-labelledby="artName">
+      <div id="paper" hidden>
+        <img id="original" alt="">
+        <img id="reversePrint" alt="" hidden>
+      </div>
+      <div class="caption">
+        <div class="heading">
+          <h2 id="artName"></h2>
+          <button id="dismiss" class="icon" aria-label="Закрыть" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+        </div>
+        <div class="legend" aria-live="polite">
+          <p id="artText"></p>
+          <p id="reverseText" hidden></p>
+        </div>
+      </div>
+      <button id="turn" hidden><svg aria-hidden="true"><use href="#reverse"/></svg>Перевернуть</button>
+    </dialog>
+    <p id="notice" role="status" hidden></p>
+    <noscript>Чтобы войти в цех, включите JavaScript.</noscript>
+    <script id="mobileBytes" type="application/json">{"architecture/breaker.glb":979640,"architecture/clay-color.webp":17242,"architecture/clay-normal.webp":202034,"architecture/clay-orm.webp":53054,"architecture/contact-mask.webp":56536,"architecture/deck-color.webp":92666,"architecture/deck-normal.webp":284448,"architecture/deck-orm.webp":141870,"architecture/dial.glb":300300,"architecture/dry-register.glb":477764,"architecture/eave.glb":551676,"architecture/extractor.glb":153444,"architecture/faience-color.webp":37270,"architecture/faience-normal.webp":157196,"architecture/faience-orm.webp":72222,"architecture/floor-color.webp":47920,"architecture/floor-normal.webp":372340,"architecture/floor-orm.webp":58658,"architecture/green-normal.webp":3566,"architecture/green-orm.webp":38582,"architecture/hose.glb":548928,"architecture/lighter.glb":1359084,"architecture/lime-color.webp":93430,"architecture/lime-normal.webp":180760,"architecture/lime-orm.webp":80148,"architecture/linotile-color.webp":44824,"architecture/linotile-normal.webp":3180,"architecture/linotile-orm.webp":41030,"architecture/locker.glb":123716,"architecture/mains.glb":927288,"architecture/meter.glb":425072,"architecture/oak-color.webp":43284,"architecture/oak-normal.webp":3930,"architecture/oak-orm.webp":38288,"architecture/panel-color.webp":30902,"architecture/panel-normal.webp":21424,"architecture/panel-orm.webp":36706,"architecture/pit-lamp.glb":625244,"architecture/plaster-color.webp":36974,"architecture/plaster-normal.webp":87954,"architecture/plaster-orm.webp":9708,"architecture/quarry-color.webp":77236,"architecture/quarry-normal.webp":91688,"architecture/quarry-orm.webp":92554,"architecture/red-color.webp":79436,"architecture/red-normal.webp":333668,"architecture/red-orm.webp":58866,"architecture/roll-shutter.glb":343136,"architecture/sill.glb":509608,"architecture/spall-color.webp":97644,"architecture/spall-normal.webp":136578,"architecture/spall-orm.webp":53514,"architecture/spindle.glb":689256,"architecture/stock.glb":1115792,"architecture/studio-marks.webp":310086,"architecture/switchgear.glb":1226692,"architecture/tread-normal.webp":202022,"architecture/tread-orm.webp":144538,"architecture/vents.glb":1110784,"architecture/winch.glb":1298184,"yard/asphalt-color.webp":113104,"yard/asphalt-normal.webp":138878,"yard/asphalt-orm.webp":119194,"yard/industrial_storage_cart.glb":841852,"yard/lifebuoy.glb":619016,"yard/roller.webp":448408,"yard/utility_box_01.glb":296532,"yard/wet-deck.webp":186856,"props/bath-color.webp":18508,"props/leather-color.webp":152300,"props/modular_pipes.glb":622216,"props/press-color.webp":17396,"props/tool_cart.glb":1305832,"props/vintage_day_bed.glb":566232,"props/worktop-color.webp":76308,"props/worn_metal_rack.glb":502176,"art/ebb.glb":2436296}</script>
+         <script id="assetRevisions" type="application/json">{"art/formatry-girl.glb":"148b009f20a68555","art/studio-test.webp":"b0b4e519a2ab7512"}</script>
+         <script id="startupBytes" type="application/json">{"architecture/breaker.glb":976936,"architecture/clay-color.webp":37238,"architecture/clay-normal.webp":344286,"architecture/clay-orm.webp":18648,"architecture/contact-mask.webp":88988,"architecture/deck-color.webp":153454,"architecture/deck-normal.webp":180398,"architecture/deck-orm.webp":239328,"architecture/dial.glb":263260,"architecture/dry-register.glb":1700380,"architecture/east-brick.glb":382356,"architecture/eave.glb":486096,"architecture/extractor.glb":202092,"architecture/faience-color.webp":101140,"architecture/faience-normal.webp":159028,"architecture/faience-orm.webp":22498,"architecture/floor-color.webp":286486,"architecture/floor-normal.webp":379116,"architecture/floor-orm.webp":14590,"architecture/green-color.webp":156878,"architecture/green-normal.webp":250600,"architecture/green-orm.webp":88298,"architecture/handled-nro.webp":273238,"architecture/hemp-color.webp":274048,"architecture/hemp-normal.webp":306010,"architecture/hemp-orm.webp":68212,"architecture/hose.glb":608708,"architecture/lime-color.webp":296402,"architecture/lime-normal.webp":345386,"architecture/lime-orm.webp":26120,"architecture/linotile-color.webp":64390,"architecture/linotile-normal.webp":160672,"architecture/linotile-orm.webp":11132,"architecture/locker.glb":126944,"architecture/mains.glb":1025496,"architecture/meter.glb":411100,"architecture/oak-color.webp":312706,"architecture/oak-normal.webp":392688,"architecture/oak-orm.webp":105876,"architecture/panel-color.webp":84536,"architecture/panel-normal.webp":24534,"architecture/panel-orm.webp":10820,"architecture/pipe-hanger.glb":127060,"architecture/pit-lamp.glb":525916,"architecture/plaster-color.webp":181802,"architecture/plaster-normal.webp":241380,"architecture/plaster-orm.webp":84048,"architecture/porcelain-color.webp":322012,"architecture/porcelain-normal.webp":236298,"architecture/porcelain-orm.webp":104734,"architecture/quarry-color.webp":379018,"architecture/quarry-normal.webp":94616,"architecture/quarry-orm.webp":44450,"architecture/red-color.webp":217658,"architecture/red-normal.webp":257250,"architecture/red-orm.webp":20026,"architecture/roll-shutter.glb":529868,"architecture/rubber-color.webp":383214,"architecture/rubber-normal.webp":248058,"architecture/rubber-orm.webp":137724,"architecture/sill.glb":400984,"architecture/spall-color.webp":257098,"architecture/spall-normal.webp":247808,"architecture/spall-orm.webp":16944,"architecture/spindle.glb":661672,"architecture/stock.glb":2091052,"architecture/studio-marks.webp":226688,"architecture/switchgear.glb":1234304,"architecture/throat.glb":520376,"architecture/tread-color.webp":40608,"architecture/tread-normal.webp":140306,"architecture/tread-orm.webp":80044,"architecture/vents.glb":1174392,"architecture/winch.glb":1536880,"architecture/wired-color.webp":84556,"architecture/wired-normal.webp":100748,"art/booth-check.webp":119376,"art/buch-proof-ru.webp":431162,"art/chase-tag.webp":17282,"art/contact-proof-ru.webp":781346,"art/day.webp":417636,"art/dispatch-copy-ru.webp":86822,"art/dispatch-ru.webp":91262,"art/ebb.glb":3096816,"art/edit-deck.webp":255386,"art/ferry.webp":136550,"art/formatry-girl.glb":7713932,"art/host-grain.webp":288922,"art/host-pigment.webp":320968,"art/key-film-ru.webp":50146,"art/lift-label.webp":31366,"art/night-local-ru.webp":728776,"art/night.webp":636004,"art/palm.webp":248476,"art/process.webp":435318,"art/register-ru.webp":81620,"art/reject-ru.webp":219484,"art/run-night-ru.webp":496342,"art/run-ru.webp":377356,"art/service-tag.webp":40966,"art/standby.webp":171822,"art/stock-ru.webp":805918,"art/studio-test.webp":182054,"art/studio-title.webp":212286,"art/tray-six.webp":137220,"art/wash-rack-note.webp":14448,"lighting/annex-sh-l2.bin":453600,"lighting/carriage-apertures-r8.bin":54432,"lighting/cloud-cover.bin":650698,"lighting/cloud-detail.bin":483480,"lighting/hall-lantern-out.bin":2816112,"lighting/hall-lantern-rgb16.bin":2550080,"lighting/hall-static-r8.bin":366929,"lighting/horizon-east.webp":181514,"lighting/horizon-north.webp":170404,"lighting/horizon-south.webp":120824,"lighting/horizon-west.webp":193266,"lighting/lower-night-rgb16.bin":17189251,"lighting/rinse-portal-r8.bin":4689,"lighting/rinse-visibility-r8.bin":217340,"lighting/workshop-survey-v3-out.bin":12308014,"lighting/workshop-survey-v3-rgbd16.bin":15857061,"props/bath-color.webp":259244,"props/bath-hrm.webp":109744,"props/cardboard_box_01.glb":216292,"props/foreman-exterior.glb":1490488,"props/kraft-grain.webp":86918,"props/kraft-pore.webp":2726,"props/kraft-tone.webp":60030,"props/leather-color.webp":250530,"props/leather-normal.webp":148096,"props/leather-rough.webp":74634,"props/metal_stool_03.glb":293024,"props/modular_pipes.glb":632756,"props/plastic_bottle_gallon.glb":154280,"props/press-color.webp":135742,"props/press-normal.webp":269126,"props/press-rough.webp":71798,"props/roll_rack_corner.glb":88416,"props/spent-color.webp":51742,"props/spent-hrm.webp":20574,"props/stationery_supplies.glb":269584,"props/tailoring-color.webp":132674,"props/tailoring-hr.webp":58026,"props/tool_cart.glb":1372244,"props/towelling-color.webp":117560,"props/towelling-hr.webp":46744,"props/type_case.glb":221536,"props/vintage_day_bed.glb":660956,"props/vintage_stapler.glb":275124,"props/worktop-color.webp":127612,"props/worktop-normal.webp":370494,"props/worktop-rough.webp":94866,"props/worn_metal_rack.glb":536352,"yard/asphalt-color.webp":366298,"yard/asphalt-normal.webp":455476,"yard/asphalt-orm.webp":81630,"yard/bell-patina.webp":32502,"yard/industrial_storage_cart.glb":978672,"yard/lifebuoy.glb":557000,"yard/roller.webp":603794,"yard/utility_box_01.glb":295544,"yard/wet-deck.webp":273072}</script>
+  </body>
+</html>

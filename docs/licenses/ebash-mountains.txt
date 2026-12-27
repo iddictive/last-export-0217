@@ -1,0 +1,27 @@
+THAW / eBASH — mountain-altai-dem.bin
+Terrain Tiles (Mapzen / Tilezen), Registry of Open Data on AWS:
+https://registry.opendata.aws/terrain-tiles/
+Dataset and attribution guidance:
+https://github.com/tilezen/joerd/blob/master/docs/data-sources.md
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+NASA / NGA / USGS Shuttle Radar Topography Mission (SRTM) public-domain elevation data.
+USGS / NGA Global Multi-resolution Terrain Elevation Data 2010 (GMTED2010), public domain.
+The author downloaded twelve 256×256 Terrarium PNG files at z12, x3044 through
+3047, y1386 through 1388, from
+https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/{x}/{y}.png
+on 2026-12-23 UTC; source headers name srtm/N50E087.tif and
+gmted/50N060E_20101117_gmted_mea075.tif.
+They were stitched north-to-south and west-to-east, decoded as
+R×256 + G + B/256 − 32768 metres, downsampled 2× by averaging 2×2 cells,
+then rounded to metres and encoded as 512×384 little-endian unsigned 16-bit
+elevations. The geometry is uniformly scaled and artistically staged with
+shore blending and subtle invented rock/snow materials for the fictional film;
+it is not a geographic reconstruction of the Baikal shoreline.
+
+Cliff material: Poly Haven, Rock Face 03, CC0 1.0 Universal.
+https://polyhaven.com/a/rock_face_03
+https://polyhaven.com/license
+Downloaded 1K diffuse (MD5 e4c34abb1aad5befe12754fad507147a) and
+OpenGL normal (MD5 cbd30858439ece391480c5e67e09de89).
+Diffuse converted to grayscale with lifted luminance to retain the stage's
+snow and blue-rock masks; normal is the unmodified JPEG scan.

@@ -1,0 +1,4 @@
+"Venus", a Shetland fourareen — Scottish Maritime Museum
+https://sketchfab.com/3d-models/venus-a-shetland-fourareen-ce4d6915e1d041459e08f2d8da521e86
+CC0 1.0 Universal · https://creativecommons.org/publicdomain/zero/1.0/
+Removed the museum stand, reduced the scan to 5749 hull triangles and scaled to 5.4864 m. Refinished as painted timber with vertex colours. Fitted a slatted sole to the inner cross-sections above the waterline, two thwarts, fasteners and mooring lines to the print quay. One opaque mesh; no textures.

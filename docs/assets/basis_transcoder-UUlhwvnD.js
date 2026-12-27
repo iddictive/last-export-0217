@@ -1,0 +1,1 @@
+var e=new URL(`basis_transcoder-VXdx5NbI.wasm`,import.meta.url).href;export{e as default};
