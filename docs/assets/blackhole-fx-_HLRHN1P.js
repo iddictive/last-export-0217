@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./three.webgpu-Dj5JXTUR.js","./three.core-D5Xlt4vV.js","./three.nodes-CbP4gUyJ.js"])))=>i.map(i=>d[i]);
-import{r as e}from"./three.module-CQyRjulh.js";import{t}from"./index-DaKGcNn0.js";function n(e){return e<0?0:e>1?1:e}function r(e,t,r){let i=n((r-e)/(t-e));return i*i*(3-2*i)}function i(e,t,r){let i=n((r-e)/(t-e));return i*i*i*(i*(i*6-15)+10)}function a(){return typeof requestAnimationFrame==`function`?new Promise(e=>{let t=!1,n=()=>{t||(t=!0,e())},r=setTimeout(n,34);requestAnimationFrame(()=>{clearTimeout(r),n()})}):new Promise(e=>setTimeout(e,0))}var o=`
+import{r as e}from"./three.module-CQyRjulh.js";import{t}from"./index-DNGW6Itg.js";function n(e){return e<0?0:e>1?1:e}function r(e,t,r){let i=n((r-e)/(t-e));return i*i*(3-2*i)}function i(e,t,r){let i=n((r-e)/(t-e));return i*i*i*(i*(i*6-15)+10)}function a(){return typeof requestAnimationFrame==`function`?new Promise(e=>{let t=!1,n=()=>{t||(t=!0,e())},r=setTimeout(n,34);requestAnimationFrame(()=>{clearTimeout(r),n()})}):new Promise(e=>setTimeout(e,0))}var o=`
   uniform vec4 uCarBhSphere;
   uniform float uCarBhTime;
   uniform float uCarBhBayAo;
