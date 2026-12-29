@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./three.webgpu-Dj5JXTUR.js","./three.core-D5Xlt4vV.js","./three.nodes-CbP4gUyJ.js"])))=>i.map(i=>d[i]);
-import{r as e}from"./three.module-CQyRjulh.js";import{O as t,k as n}from"./main-Dt1P2rne.js";import{t as r}from"./index-DG2Xfds4.js";function i(e){return e<0?0:e>1?1:e}function a(e,t,n){let r=i((n-e)/(t-e));return r*r*(3-2*r)}var o=`
+import{r as e}from"./three.module-CQyRjulh.js";import{O as t,k as n}from"./main-CJyJRAid.js";import{t as r}from"./index-B1GKjvPV.js";function i(e){return e<0?0:e>1?1:e}function a(e,t,n){let r=i((n-e)/(t-e));return r*r*(3-2*r)}var o=`
   varying vec3 vWorldPos;
   varying vec4 vProj;
   void main() {
