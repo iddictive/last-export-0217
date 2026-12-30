@@ -24,7 +24,7 @@
     <meta name="twitter:image" content="https://iddictive.github.io/last-export-0217/assets/social/workshop-63edf550b552e9c0.jpg">
     <meta name="twitter:image:alt" content="A warmly lit proof table and printing press seen from the gallery of the night workshop.">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23111414'/%3E%3Cg fill='none' stroke='%23ffb98e' stroke-width='2'%3E%3Cpath d='M16 2v28M2 16h28'/%3E%3Ccircle cx='16' cy='16' r='9'/%3E%3C/g%3E%3C/svg%3E">
-    <script type="module" crossorigin src="./assets/index-DcBATVJi.js"></script>
+    <script type="module" crossorigin src="./assets/index-IB0AjKSS.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DuU7YOvv.css">
   </head>
   <body data-mode="loading">
@@ -99,6 +99,22 @@
             ru:'Печатный цех, вид от первого лица',es:'Taller de impresión, vista en primera persona'
           }[lang]);
           root.setAttribute('data-boot-locale',lang);
+          // Start fetching KADR WASM in parallel with JS modules on WebGPU-capable browsers.
+          try {
+            const q = new URLSearchParams(location.search);
+            const backend = (q.get('backend') || '').toLowerCase();
+            let stored = '';
+            try { stored = (sessionStorage.getItem('last-export:backend') || sessionStorage.getItem('engine:backend') || '').toLowerCase(); } catch {}
+            const wantWebGL = backend === 'webgl2' || backend === 'webgl' || (!backend && (stored === 'webgl2' || stored === 'webgl'));
+            if (navigator.gpu && !wantWebGL && q.get('renderer') !== 'legacy' && !q.has('benchmark')) {
+              const link = document.createElement('link');
+              link.rel = 'preload';
+              link.as = 'fetch';
+              link.crossOrigin = 'anonymous';
+              link.href = new URL('kadr-pkg/kadr_web_bg.wasm', document.baseURI).href;
+              document.head.appendChild(link);
+            }
+          } catch {}
         })();
       </script>
     </main>
